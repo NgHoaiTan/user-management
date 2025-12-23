@@ -118,9 +118,6 @@ public class UserServiceImpl implements IUserService {
         if (userDto.getAddress() != null) {
             user.setAddress(userDto.getAddress());
         }
-        if (userDto.getEmail() != null) {
-            user.setEmail(userDto.getEmail());
-        }
 
         User savedUser = userRepository.save(user);
 
